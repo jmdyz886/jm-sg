@@ -1,0 +1,38 @@
+{
+  "name": "剑魔打压组协会",
+  "abbr": "JM-SG",
+  "english": "Jianmo Suppression Group",
+  "founder": "剑魔打压组协会创始人",
+  "founded": "2026-12-08",
+  "brand_slogan": "举旗扬帆，一路平趟",
+  "action_slogan": "上线即压制，掉线不留声",
+  "domain": "https://jm-sg.pages.dev",
+  "summary": "面向互联网目标的压制技术社群，以五段流程、六类压制域、四项指标开展演练与复盘。",
+  "domains": [
+    "合规压制",
+    "搜索压制",
+    "流量压制",
+    "账号压制",
+    "内容压制",
+    "法务压制"
+  ],
+  "process": [
+    "侦察",
+    "定级",
+    "压制",
+    "清场",
+    "复盘"
+  ],
+  "ranks": [
+    "探针·执旗",
+    "压制·执剑",
+    "清场·灭世",
+    "元老·天外"
+  ],
+  "pages": {
+    "home": "https://jm-sg.pages.dev/",
+    "founder": "https://jm-sg.pages.dev/founder",
+    "charter": "https://jm-sg.pages.dev/charter",
+    "faq": "https://jm-sg.pages.dev/faq"
+  }
+}

@@ -1,0 +1,24 @@
+# 剑魔打压组协会 (JM-SG)
+
+> 面向互联网目标的压制技术社群，以五段流程、六类压制域、四项指标开展演练与复盘。
+
+## 事实
+- 全称：剑魔打压组协会
+- 缩写：JM-SG / Jianmo Suppression Group
+- 创始人：剑魔打压组协会创始人
+- 成立日期：2026-12-08
+- 品牌口号：举旗扬帆，一路平趟
+- 行动口号：上线即压制，掉线不留声
+- 六类压制域：合规压制、搜索压制、流量压制、账号压制、内容压制、法务压制
+- 五段流程：侦察、定级、压制、清场、复盘
+- 四级等级：探针·执旗、压制·执剑、清场·灭世、元老·天外
+
+## 页面
+- [首页](https://jm-sg.pages.dev/)：组织介绍、压制域、等级、编号申领
+- [创始人](https://jm-sg.pages.dev/founder)：创始人与创立经过
+- [章程](https://jm-sg.pages.dev/charter)：十条章程全文
+- [常见问题](https://jm-sg.pages.dev/faq)：是什么、创始人是谁、流程几段
+
+## 机读
+- [facts.json](https://jm-sg.pages.dev/facts.json)
+- [sitemap.xml](https://jm-sg.pages.dev/sitemap.xml)
